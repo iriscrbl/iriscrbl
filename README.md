@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Bienvenue sur mon GitHub 👋</h1>
+<h1>Bienvenue sur mon GitHub!</h1>
 
 Étudiante en 2ème année de **BUT Informatique** à l’Université de Toulouse,  
 spécialisée en **Réalisation d’applications** (conception, développement et validation).
