@@ -49,7 +49,12 @@ Je suis passionnée par le développement logiciel, web et mobile.
 
 ## Projets
 
-Tous mes projets sont disponibles ici!
+Tous mes projets sont disponibles dans mes repositories!
+Voici quelques projets réalisés : 
+- [Application de gestion de parkings Toulousains](https://github.com/iriscrbl/Parkin-Rose)
+- [Proxy-FTP](https://github.com/iriscrbl/Proxy-FTP)
+- [Site de gestion d'une équipe de football](https://github.com/iriscrbl/Site-gestion-equipe-foot)
+
 
 ## Me contacter
 
