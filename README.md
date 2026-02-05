@@ -1,16 +1,60 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**iriscrbl/iriscrbl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>Bienvenue sur mon GitHub 👋</h1>
 
-Here are some ideas to get you started:
+Étudiante en 2ème année de **BUT Informatique** à l’Université de Toulouse,  
+spécialisée en **Réalisation d’applications** (conception, développement et validation).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## À propos de moi
+
+Je suis passionnée par le développement logiciel, web et mobile. 
+
+🌱 J’apprends actuellement :
+- les **API REST**
+- les protocoles **HTTP**
+- la virtualisation avec **Docker**
+- le **JavaScript**
+
+---
+
+## Compétences techniques
+
+### Langages
+- Java  
+- JavaScript  
+- PHP  
+- SQL  
+- Python  
+- HTML / CSS  
+- C  
+- Ada  
+- Shell  
+
+### Outils maîtrisés
+- **IDE** : Eclipse, Visual Studio Code  
+- **Versioning** : GitHub, GitLab  
+- **Tests** : JUnit  
+- **Bases de données** : MySQL, Oracle APEX  
+- **Systèmes** : Linux  
+- **Gestion de projet** : GanttProject  
+- **Bureautique** : Suite Office (Excel, Word, Access…)  
+- **DevOps / API** : Docker, Postman  
+- **Virtualisation** : VirtualBox, VMware Workstation Pro  
+
+---
+
+## Projets
+
+Tous mes projets sont disponibles ici!
+
+## Me contacter
+
+LinkedIn : https://www.linkedin.com/in/iris-corbill%C3%A9-15b172358/
+
+Email : corbilleiris@gmail.com
+
+⭐ N’hésitez pas à explorer mes projets et à me contacter !
